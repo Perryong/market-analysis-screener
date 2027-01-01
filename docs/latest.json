@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": 1798776442.4637017,
+  "generated_at": 1798790842.3927553,
   "mode": "live",
   "results": [
     {
@@ -10,7 +10,7 @@
       "status": "INVALIDATED",
       "side": "SHORT",
       "score": 32.4,
-      "checked_at": 1798776462.789098,
+      "checked_at": 1798790862.7268822,
       "setup_close": 1798750800.0,
       "hourly_close": 1798749000.0,
       "reasons": [],
@@ -404,7 +404,7 @@
       "status": "INVALIDATED",
       "side": "SHORT",
       "score": 28.4,
-      "checked_at": 1798776457.8169246,
+      "checked_at": 1798790857.706294,
       "setup_close": 1798750800.0,
       "hourly_close": 1798749000.0,
       "reasons": [],
@@ -798,7 +798,7 @@
       "status": "INVALIDATED",
       "side": "SHORT",
       "score": 28.1,
-      "checked_at": 1798776447.7196007,
+      "checked_at": 1798790847.4595473,
       "setup_close": 1798750800.0,
       "hourly_close": 1798749000.0,
       "reasons": [],
@@ -1192,7 +1192,7 @@
       "status": "INVALIDATED",
       "side": "SHORT",
       "score": 27.5,
-      "checked_at": 1798776452.7760808,
+      "checked_at": 1798790852.5965173,
       "setup_close": 1798750800.0,
       "hourly_close": 1798749000.0,
       "reasons": [],
@@ -1583,7 +1583,7 @@
       "status": "INVALIDATED",
       "side": "SHORT",
       "score": 26.1,
-      "checked_at": 1798776455.3391924,
+      "checked_at": 1798790855.1844902,
       "setup_close": 1798750800.0,
       "hourly_close": 1798749000.0,
       "reasons": [],
@@ -1977,7 +1977,7 @@
       "status": "INVALIDATED",
       "side": "LONG",
       "score": 17.1,
-      "checked_at": 1798776460.3429508,
+      "checked_at": 1798790860.2567925,
       "setup_close": 1798750800.0,
       "hourly_close": 1798749000.0,
       "reasons": [],
@@ -2368,17 +2368,17 @@
       "regime": "BEARISH",
       "status": "INVALIDATED",
       "side": "LONG",
-      "score": 13.8,
-      "checked_at": 1798776471.5623786,
-      "setup_close": 1798776000.0,
-      "hourly_close": 1798776000.0,
+      "score": 11.6,
+      "checked_at": 1798790871.242232,
+      "setup_close": 1798790400.0,
+      "hourly_close": 1798790400.0,
       "reasons": [],
       "upper": 473.0,
       "lower": 451.6,
       "atr": 6.61428571428572,
-      "volume_ratio": 1.376542869193788,
-      "compression": 1.0605564648117842,
-      "close": 465.5,
+      "volume_ratio": 1.1552308002032063,
+      "compression": 1.0746268656716422,
+      "close": 463.3,
       "level": 473.0,
       "trigger": 1798689600.0,
       "target": 494.4,
@@ -2390,20 +2390,11 @@
       "plan_rr": 18.760175328741205,
       "source": "Binance spot / UTC",
       "quote": {
-        "price": 465.4,
-        "time": 1798776469.949
+        "price": 463.1,
+        "time": 1798790871.059
       },
       "quote_error": null,
       "candles": [
-        {
-          "start": 1798200000.0,
-          "end": 1798214400.0,
-          "open": 471.3,
-          "high": 473.1,
-          "low": 463.0,
-          "close": 465.5,
-          "volume": 18387.674
-        },
         {
           "start": 1798214400.0,
           "end": 1798228800.0,
@@ -2754,6 +2745,15 @@
           "low": 462.0,
           "close": 465.5,
           "volume": 15688.276
+        },
+        {
+          "start": 1798776000.0,
+          "end": 1798790400.0,
+          "open": 465.5,
+          "high": 465.8,
+          "low": 461.6,
+          "close": 463.3,
+          "volume": 13846.415
         }
       ]
     },
@@ -2763,17 +2763,17 @@
       "regime": "BEARISH",
       "status": "INVALIDATED",
       "side": "LONG",
-      "score": 10.8,
-      "checked_at": 1798776470.8189354,
-      "setup_close": 1798776000.0,
-      "hourly_close": 1798776000.0,
+      "score": 6.0,
+      "checked_at": 1798790870.4952393,
+      "setup_close": 1798790400.0,
+      "hourly_close": 1798790400.0,
       "reasons": [],
       "upper": 50419.29,
       "lower": 47676.34,
-      "atr": 909.1114285714284,
-      "volume_ratio": 1.0279402094895425,
-      "compression": 0.9831541377791573,
-      "close": 49224.57,
+      "atr": 893.5414285714281,
+      "volume_ratio": 0.4202860673953084,
+      "compression": 0.939989125003673,
+      "close": 49422.96,
       "level": 50419.29,
       "trigger": 1798689600.0,
       "target": 53162.240000000005,
@@ -2785,20 +2785,11 @@
       "plan_rr": 380.12432812324056,
       "source": "Binance spot / UTC",
       "quote": {
-        "price": 49211.89,
-        "time": 1798776470.001
+        "price": 49390.69,
+        "time": 1798790870.005
       },
       "quote_error": null,
       "candles": [
-        {
-          "start": 1798200000.0,
-          "end": 1798214400.0,
-          "open": 50343.19,
-          "high": 50435.0,
-          "low": 49126.0,
-          "close": 49463.01,
-          "volume": 4518.93435
-        },
         {
           "start": 1798214400.0,
           "end": 1798228800.0,
@@ -3149,6 +3140,15 @@
           "low": 49080.65,
           "close": 49224.57,
           "volume": 3772.19993
+        },
+        {
+          "start": 1798776000.0,
+          "end": 1798790400.0,
+          "open": 49224.58,
+          "high": 49466.44,
+          "low": 49100.01,
+          "close": 49422.96,
+          "volume": 1550.90306
         }
       ]
     },
@@ -3158,17 +3158,17 @@
       "regime": "BEARISH",
       "status": "INVALIDATED",
       "side": "LONG",
-      "score": 6.9,
-      "checked_at": 1798776471.1880913,
-      "setup_close": 1798776000.0,
-      "hourly_close": 1798776000.0,
+      "score": 4.7,
+      "checked_at": 1798790870.8710792,
+      "setup_close": 1798790400.0,
+      "hourly_close": 1798790400.0,
       "reasons": [],
       "upper": 1617.99,
       "lower": 1521.8,
-      "atr": 31.554285714285747,
-      "volume_ratio": 0.6111775439034768,
-      "compression": 0.9750281290409255,
-      "close": 1593.09,
+      "atr": 31.025000000000027,
+      "volume_ratio": 0.4327588002576545,
+      "compression": 0.9877415262228477,
+      "close": 1600.36,
       "level": 1617.99,
       "trigger": 1798689600.0,
       "target": 1714.18,
@@ -3179,20 +3179,11 @@
       "plan_rr": 7.857238711484164,
       "source": "Binance spot / UTC",
       "quote": {
-        "price": 1591.99,
-        "time": 1798776471.004
+        "price": 1601.27,
+        "time": 1798790870.01
       },
       "quote_error": null,
       "candles": [
-        {
-          "start": 1798200000.0,
-          "end": 1798214400.0,
-          "open": 1610.18,
-          "high": 1614.72,
-          "low": 1563.38,
-          "close": 1574.38,
-          "volume": 67449.3726
-        },
         {
           "start": 1798214400.0,
           "end": 1798228800.0,
@@ -3543,6 +3534,15 @@
           "low": 1586.08,
           "close": 1593.09,
           "volume": 25459.2173
+        },
+        {
+          "start": 1798776000.0,
+          "end": 1798790400.0,
+          "open": 1593.1,
+          "high": 1605.56,
+          "low": 1587.34,
+          "close": 1600.36,
+          "volume": 18027.0045
         }
       ]
     },
@@ -3553,7 +3553,7 @@
       "status": "EXPIRED",
       "side": "SHORT",
       "score": 25.0,
-      "checked_at": 1798776450.3371675,
+      "checked_at": 1798790850.081383,
       "setup_close": 1798750800.0,
       "hourly_close": 1798749000.0,
       "reasons": [],
@@ -3944,7 +3944,7 @@
       "status": "EXPIRED",
       "side": "LONG",
       "score": 19.4,
-      "checked_at": 1798776465.3608947,
+      "checked_at": 1798790865.1790435,
       "setup_close": 1798750800.0,
       "hourly_close": 1798749000.0,
       "reasons": [],
@@ -4335,7 +4335,7 @@
       "status": "EXPIRED",
       "side": "LONG",
       "score": 19.0,
-      "checked_at": 1798776467.9274476,
+      "checked_at": 1798790867.7073808,
       "setup_close": 1798750800.0,
       "hourly_close": 1798749000.0,
       "reasons": [],
@@ -4729,17 +4729,17 @@
       "regime": "BEARISH",
       "status": "EXPIRED",
       "side": "SHORT",
-      "score": 16.3,
-      "checked_at": 1798776471.9300072,
-      "setup_close": 1798776000.0,
-      "hourly_close": 1798776000.0,
+      "score": 16.4,
+      "checked_at": 1798790871.625401,
+      "setup_close": 1798790400.0,
+      "hourly_close": 1798790400.0,
       "reasons": [],
       "upper": 0.8329,
       "lower": 0.7787,
-      "atr": 0.012385714285714278,
-      "volume_ratio": 0.6000161018202416,
-      "compression": 0.9912536443148697,
-      "close": 0.7412,
+      "atr": 0.012235714285714279,
+      "volume_ratio": 0.30397839909395047,
+      "compression": 0.8883161512027494,
+      "close": 0.7427,
       "level": 0.7787,
       "trigger": 1798444800.0,
       "target": 0.7244999999999999,
@@ -4750,20 +4750,11 @@
       "plan_rr": 2.968120477214924,
       "source": "Binance spot / UTC",
       "quote": {
-        "price": 0.7414,
-        "time": 1798776470.812
+        "price": 0.7435,
+        "time": 1798790871.303
       },
       "quote_error": null,
       "candles": [
-        {
-          "start": 1798200000.0,
-          "end": 1798214400.0,
-          "open": 0.8302,
-          "high": 0.8329,
-          "low": 0.8056,
-          "close": 0.8106,
-          "volume": 21457958.2
-        },
         {
           "start": 1798214400.0,
           "end": 1798228800.0,
@@ -5114,6 +5105,15 @@
           "low": 0.7376,
           "close": 0.7412,
           "volume": 8477157.3
+        },
+        {
+          "start": 1798776000.0,
+          "end": 1798790400.0,
+          "open": 0.7412,
+          "high": 0.7443,
+          "low": 0.739,
+          "close": 0.7427,
+          "volume": 4079140.2
         }
       ]
     },
@@ -5124,7 +5124,7 @@
       "status": "EXPIRED",
       "side": "LONG",
       "score": 14.5,
-      "checked_at": 1798776470.4028199,
+      "checked_at": 1798790870.108696,
       "setup_close": 1798750800.0,
       "hourly_close": 1798749000.0,
       "reasons": [],
@@ -5517,17 +5517,17 @@
       "regime": "BEARISH",
       "status": "EXPIRED",
       "side": "LONG",
-      "score": 6.6,
-      "checked_at": 1798776472.297198,
-      "setup_close": 1798776000.0,
-      "hourly_close": 1798776000.0,
+      "score": 4.2,
+      "checked_at": 1798790871.9961524,
+      "setup_close": 1798790400.0,
+      "hourly_close": 1798790400.0,
       "reasons": [],
       "upper": 58.65,
       "lower": 52.97,
-      "atr": 1.3421428571428575,
-      "volume_ratio": 0.6560367004338984,
-      "compression": 1.216666666666667,
-      "close": 60.02,
+      "atr": 1.3150000000000008,
+      "volume_ratio": 0.41791503874586844,
+      "compression": 1.1379605826906594,
+      "close": 60.18,
       "level": 58.65,
       "trigger": 1797652800.0,
       "target": 64.33,
@@ -5538,20 +5538,11 @@
       "plan_rr": 1.437428824497028,
       "source": "Binance spot / UTC",
       "quote": {
-        "price": 60.0,
-        "time": 1798776470.703
+        "price": 60.2,
+        "time": 1798790871.78
       },
       "quote_error": null,
       "candles": [
-        {
-          "start": 1798200000.0,
-          "end": 1798214400.0,
-          "open": 62.39,
-          "high": 62.49,
-          "low": 60.6,
-          "close": 60.99,
-          "volume": 509351.628
-        },
         {
           "start": 1798214400.0,
           "end": 1798228800.0,
@@ -5902,6 +5893,15 @@
           "low": 59.47,
           "close": 60.02,
           "volume": 203459.351
+        },
+        {
+          "start": 1798776000.0,
+          "end": 1798790400.0,
+          "open": 60.02,
+          "high": 60.26,
+          "low": 59.79,
+          "close": 60.18,
+          "volume": 129609.704
         }
       ]
     },
@@ -5913,7 +5913,7 @@
       "reasons": [
         "Provider HTTP 401; check entitlement, region and rate limits"
       ],
-      "checked_at": 1798776442.4637017,
+      "checked_at": 1798790842.3927553,
       "score": 0
     },
     {
@@ -5924,7 +5924,7 @@
       "reasons": [
         "Provider HTTP 401; check entitlement, region and rate limits"
       ],
-      "checked_at": 1798776442.4637017,
+      "checked_at": 1798790842.3927553,
       "score": 0
     }
   ],
